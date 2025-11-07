@@ -1,0 +1,66 @@
+<!doctype html>
+<p class="bio">Manlio Argueta es autor de novelas, cuentos y trabajos críticos que exploran la historia reciente de El Salvador y la vida de su gente. Su lenguaje combina un fuerte realismo con pasajes líricos y un interés por las voces populares y campesinas.</p>
+
+
+<details>
+<summary>Prólogo de "Un día en la vida" (resumen)</summary>
+<div class="prologue">
+"Un día en la vida" ofrece una mirada íntima y brutal sobre la represión y la resistencia en El Salvador. El prólogo (o las notas introductorias en distintas ediciones) suele situar la novela en el contexto de la brutalidad estatal, preparando al lector para una narración que alterna lo cotidiano con hechos traumáticos y testimoniales.
+</div>
+</details>
+
+
+<div class="actions">
+<a class="btn" href="#manlio-argueta">Ver más</a>
+<a class="btn secondary" href="https://es.wikipedia.org/wiki/Manlio_Argueta" target="_blank" rel="noopener">Más información</a>
+</div>
+</div>
+</article>
+
+
+<!-- Salarrué (Salvador Salazar Arrué) -->
+<article class="card" id="salarrue">
+<img src="img/250px-Salarrue_joven.jpg" alt="Salvador Salazar Arrué (Salarrué)" />
+<div class="card-content">
+<div class="meta">Cuentista, novelista y poeta — 1899–1975</div>
+<h2>Salvador Salazar Arrué (Salarrué)</h2>
+<p class="bio">Conocido como Salarrué, fue un narrador fundamental en la literatura salvadoreña. Su obra se caracteriza por una prosa lírica y la evocación de ambientes rurales, costumbres populares y un lenguaje cercano a la oralidad. Sus "Cuentos de barro" y otras colecciones forman parte del canon nacional.</p>
+
+
+<details>
+<summary>Prólogo de "Cuentos de Barro" (resumen)</summary>
+<div class="prologue">
+El prólogo de las colecciones de Salarrué suele destacar la intención del autor de rescatar voces populares y mitos del país. Más que presentaciones académicas, los textos introductorios ponen énfasis en la oralidad y la humildad de los personajes, invitando al lector a entrar en un mundo de fábulas y costumbres rurales.
+</div>
+</details>
+
+
+<div class="actions">
+<a class="btn" href="#salarrue">Ver más</a>
+<a class="btn secondary" href="https://es.wikipedia.org/wiki/Salvador_Salazar_Arru%C3%A9" target="_blank" rel="noopener">Más información</a>
+</div>
+</div>
+</article>
+
+
+</main>
+
+
+<footer>
+<p>Nota: las biografías y los resúmenes del prólogo son descripciones breves hechas para este ejemplo. Si deseas que incluya el prólogo original (texto literal) de alguna obra, indícame cuál y yo comprobaré los derechos de autor y extraeré un fragmento permitido o te incluiré un enlace a la edición pública correspondiente.</p>
+</footer>
+
+
+<script>
+// Pequeña mejora UX: desplazamiento suave para los botones "Ver más"
+document.querySelectorAll('.btn[href^="#"]').forEach(btn=>{
+btn.addEventListener('click', e=>{
+e.preventDefault();
+const id = btn.getAttribute('href').slice(1);
+const el = document.getElementById(id);
+if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+})
+})
+</script>
+</body>
+</html>
